@@ -7,9 +7,11 @@ Password-protected presentation, served by GitHub Pages.
 To re-encrypt after editing `src/index.html` (or to change the password):
 
 ```bash
-npx staticrypt@3 src/index.html -p '<password>' --short -d . \
+npx staticrypt@3 src/index.html -p '<password>' --short -d . -t template/password_template.html \
   --template-title "Hotchkiss deck" \
   --template-instructions "Enter the password to view this presentation." \
   --template-color-primary "#0072C6" --template-color-secondary "#060f22" \
   --template-button "Open"
 ```
+
+The password page uses a custom template (`template/password_template.html`) with `bg.jpg` as its background. The background is visible to anyone, before the password is entered.
