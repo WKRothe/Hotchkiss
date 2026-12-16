@@ -1,4 +1,4 @@
-# Hotchkiss deck
+# AI at Hotchkiss
 
 Password-protected presentation, served by GitHub Pages.
 
@@ -8,7 +8,7 @@ To re-encrypt after editing `src/index.html` (or to change the password):
 
 ```bash
 npx staticrypt@3 src/index.html -p '<password>' --short -d . -t template/password_template.html \
-  --template-title "Hotchkiss deck" \
+  --template-title "AI at Hotchkiss" \
   --template-instructions "Enter the password to view this presentation." \
   --template-color-primary "#0072C6" --template-color-secondary "#060f22" \
   --template-button "Open"
