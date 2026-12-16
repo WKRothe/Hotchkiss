@@ -1,0 +1,15 @@
+# Hotchkiss deck
+
+Password-protected presentation, served by GitHub Pages.
+
+`index.html` is encrypted with [StatiCrypt](https://github.com/robinmoisson/staticrypt) (AES-256, PBKDF2). The readable source is kept locally in `src/` and is never committed.
+
+To re-encrypt after editing `src/index.html` (or to change the password):
+
+```bash
+npx staticrypt@3 src/index.html -p '<password>' --short -d . \
+  --template-title "Hotchkiss deck" \
+  --template-instructions "Enter the password to view this presentation." \
+  --template-color-primary "#0072C6" --template-color-secondary "#060f22" \
+  --template-button "Open"
+```
